@@ -39,3 +39,11 @@ I’ve worked in tech since 2008. I build AI-powered testing workflows for web a
 **Reporting & analytics**
 
 ![Allure](https://img.shields.io/badge/Allure-43566B?style=for-the-badge) ![TestRail](https://img.shields.io/badge/TestRail-43566B?style=for-the-badge) ![Jira](https://img.shields.io/badge/Jira-43566B?style=for-the-badge) ![Mixpanel](https://img.shields.io/badge/Mixpanel-43566B?style=for-the-badge)
+
+## GitHub activity
+
+![Contribution overview](https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Petroffn&theme=github)
+![Contribution statistics](https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Petroffn&theme=github)
+![Languages by public repository](https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Petroffn&theme=github)
+
+Based on public GitHub data.
