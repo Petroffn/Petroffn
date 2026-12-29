@@ -10,7 +10,7 @@ I’ve worked in tech since 2008. I build AI-powered testing workflows for web a
 ### What I’m building
 
 - **AI QA workflows** that turn a ticket and a pull request into a test plan, run checks against the right build, and report what passed, failed, or was blocked.
-- **A mobile QA lab** on a Mac mini for running iOS and Android tests, collecting screenshots and logs, and publishing Allure reports.
+- **Mobile QA research on a Mac mini.** I experiment with how AI agents can run the same test scenario on iOS and Android and what evidence makes the results reproducible.
 - **An open-source QA toolkit** in English and Ukrainian with reusable agent skills and MCP tools for iOS and Android testing. In development.
 
 ### Tech stack
@@ -44,7 +44,7 @@ I’ve worked in tech since 2008. I build AI-powered testing workflows for web a
 ### Над чим працюю
 
 - **QA-процеси з ШІ.** На основі задачі та pull request агенти складають план тестування, запускають перевірки на потрібній збірці й звітують про результати та блокери.
-- **Мобільна QA-лабораторія на Mac mini.** Запускаю тести для iOS та Android, збираю знімки екрана й логи та публікую звіти в Allure.
+- **Дослідження мобільного тестування на Mac mini.** Експериментую з тим, як ШІ-агенти можуть проходити той самий тестовий сценарій на iOS та Android і які дані допомагають відтворити результат.
 - **Відкритий набір QA-інструментів** англійською та українською. Розробляю багаторазові навички для агентів та MCP-інструменти для тестування iOS і Android.
 
 ### Технології та інструменти
