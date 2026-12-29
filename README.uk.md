@@ -1,14 +1,7 @@
 <p align="right"><a href="https://github.com/Petroffn">🇬🇧 English</a> · 🇺🇦 Українська</p>
 
 <h1 align="center">Микола Петров</h1>
-
-<p align="center">
-  <img alt="Перегляди профілю" src="https://komarev.com/ghpvc/?username=Petroffn&amp;label=%D0%9F%D0%B5%D1%80%D0%B5%D0%B3%D0%BB%D1%8F%D0%B4%D0%B8%20%D0%BF%D1%80%D0%BE%D1%84%D1%96%D0%BB%D1%8E&amp;color=7048B8&amp;style=flat-square">
-  <img alt="Підписники" src="https://img.shields.io/github/followers/Petroffn?label=%D0%9F%D1%96%D0%B4%D0%BF%D0%B8%D1%81%D0%BD%D0%B8%D0%BA%D0%B8&amp;logo=github&amp;color=007EC6&amp;style=flat-square">
-  <img alt="Зірки" src="https://img.shields.io/github/stars/Petroffn?label=%D0%97%D1%96%D1%80%D0%BA%D0%B8&amp;logo=github&amp;color=007EC6&amp;style=flat-square">
-</p>
-
-<p align="center"><strong>AI QA Engineer @ Lemon.io</strong><br>Веб · iOS · Android · <a href="https://www.linkedin.com/in/petroffn/">LinkedIn</a></p>
+<p align="center"><strong>AI QA Engineer @ <a href="https://lemon.io/">Lemon.io</a></strong><br>Веб · iOS · Android · <a href="https://www.linkedin.com/in/petroffn/">LinkedIn</a></p>
 
 Працюю в ІТ з 2008 року. Створюю процеси тестування веб- і мобільних застосунків із ШІ, спираючись на досвід дослідницького тестування й автоматизації. Живу в Батумі, Грузія.
 
