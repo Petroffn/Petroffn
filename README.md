@@ -9,7 +9,7 @@ I’ve worked in tech since 2008. I build AI-powered testing workflows for web a
 
 - **AI QA workflows** that turn a ticket and a pull request into a test plan, run checks against the right build, and report what passed, failed, or was blocked.
 - **Mobile QA research on a local Mac server.** I experiment with how AI agents can run the same test scenario on iOS and Android and what evidence makes the results reproducible.
-- **An open-source QA toolkit** in English and Ukrainian with reusable agent skills and MCP tools for iOS and Android testing. In development.
+- **Making mobile QA easier to get started with.** I’m exploring how reusable agent skills and MCP tools can make iOS and Android testing easier to learn and use, with practical examples in English and Ukrainian.
 
 ### Tech stack
 
