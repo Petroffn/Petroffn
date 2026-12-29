@@ -39,3 +39,11 @@
 **Звітність та аналітика**
 
 ![Allure](https://img.shields.io/badge/Allure-43566B?style=for-the-badge) ![TestRail](https://img.shields.io/badge/TestRail-43566B?style=for-the-badge) ![Jira](https://img.shields.io/badge/Jira-43566B?style=for-the-badge) ![Mixpanel](https://img.shields.io/badge/Mixpanel-43566B?style=for-the-badge)
+
+## Активність на GitHub
+
+![Графік внесків](https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Petroffn&theme=github)
+![Статистика внесків](https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Petroffn&theme=github)
+![Мови публічних репозиторіїв](https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Petroffn&theme=github)
+
+Статистика за публічними даними GitHub.
