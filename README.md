@@ -13,23 +13,23 @@ I’ve worked in tech since 2008. I build AI-powered testing workflows for web a
 
 ### Tech stack
 
-**Web & API**
+**Testing Tools**
 
-![Playwright](https://img.shields.io/badge/Playwright-237B72?style=for-the-badge) ![Postman](https://img.shields.io/badge/Postman-237B72?style=for-the-badge) ![Chrome DevTools](https://img.shields.io/badge/Chrome%20DevTools-237B72?style=for-the-badge)
+![Playwright](https://img.shields.io/badge/Playwright-237B72?style=for-the-badge) ![Postman](https://img.shields.io/badge/Postman-237B72?style=for-the-badge) ![Chrome DevTools](https://img.shields.io/badge/Chrome%20DevTools-237B72?style=for-the-badge) ![Appium](https://img.shields.io/badge/Appium-325DA8?style=for-the-badge) ![WebdriverIO](https://img.shields.io/badge/WebdriverIO-325DA8?style=for-the-badge) ![Android Emulator](https://img.shields.io/badge/Android%20Emulator-325DA8?style=for-the-badge) ![iOS Simulator](https://img.shields.io/badge/iOS%20Simulator-325DA8?style=for-the-badge) ![ADB](https://img.shields.io/badge/ADB-325DA8?style=for-the-badge) ![Xcode](https://img.shields.io/badge/Xcode-325DA8?style=for-the-badge)
 
-**Mobile**
+**Languages**
 
-![Appium](https://img.shields.io/badge/Appium-325DA8?style=for-the-badge) ![WebdriverIO](https://img.shields.io/badge/WebdriverIO-325DA8?style=for-the-badge) ![Android Emulator](https://img.shields.io/badge/Android%20Emulator-325DA8?style=for-the-badge) ![iOS Simulator](https://img.shields.io/badge/iOS%20Simulator-325DA8?style=for-the-badge) ![ADB](https://img.shields.io/badge/ADB-325DA8?style=for-the-badge) ![Xcode](https://img.shields.io/badge/Xcode-325DA8?style=for-the-badge)
+![Python](https://img.shields.io/badge/Python-5264A1?style=for-the-badge) ![TypeScript](https://img.shields.io/badge/TypeScript-5264A1?style=for-the-badge) ![Shell](https://img.shields.io/badge/Shell-5264A1?style=for-the-badge)
 
-**AI & agents**
+**AI & Agent Tooling**
 
 ![Codex](https://img.shields.io/badge/Codex-7346A8?style=for-the-badge) ![Claude Code](https://img.shields.io/badge/Claude%20Code-7346A8?style=for-the-badge) ![MCP](https://img.shields.io/badge/MCP-7346A8?style=for-the-badge) ![Agent Skills](https://img.shields.io/badge/Agent%20Skills-7346A8?style=for-the-badge) ![Playwright MCP](https://img.shields.io/badge/Playwright%20MCP-7346A8?style=for-the-badge) ![Appium MCP](https://img.shields.io/badge/Appium%20MCP-7346A8?style=for-the-badge)
 
-**CI & infrastructure**
+**DevOps & Infrastructure**
 
 ![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-A04B22?style=for-the-badge) ![Docker](https://img.shields.io/badge/Docker-A04B22?style=for-the-badge) ![Cloudflare](https://img.shields.io/badge/Cloudflare-A04B22?style=for-the-badge) ![macOS runners](https://img.shields.io/badge/macOS%20runners-A04B22?style=for-the-badge)
 
-**Reporting & analytics**
+**Reporting & Analytics**
 
 ![Allure](https://img.shields.io/badge/Allure-43566B?style=for-the-badge) ![TestRail](https://img.shields.io/badge/TestRail-43566B?style=for-the-badge) ![Jira](https://img.shields.io/badge/Jira-43566B?style=for-the-badge) ![Mixpanel](https://img.shields.io/badge/Mixpanel-43566B?style=for-the-badge)
 
