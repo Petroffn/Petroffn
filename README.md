@@ -1,14 +1,7 @@
 <p align="right">🇬🇧 English · <a href="https://github.com/Petroffn/Petroffn/blob/main/README.uk.md">🇺🇦 Українська</a></p>
 
 <h1 align="center">Mykola Petrov</h1>
-
-<p align="center">
-  <img alt="Profile views" src="https://komarev.com/ghpvc/?username=Petroffn&amp;label=Profile%20views&amp;color=7048B8&amp;style=flat-square">
-  <img alt="Followers" src="https://img.shields.io/github/followers/Petroffn?label=Followers&amp;logo=github&amp;color=007EC6&amp;style=flat-square">
-  <img alt="Stars" src="https://img.shields.io/github/stars/Petroffn?label=Stars&amp;logo=github&amp;color=007EC6&amp;style=flat-square">
-</p>
-
-<p align="center"><strong>AI QA Engineer @ Lemon.io</strong><br>Web · iOS · Android · <a href="https://www.linkedin.com/in/petroffn/">LinkedIn</a></p>
+<p align="center"><strong>AI QA Engineer @ <a href="https://lemon.io/">Lemon.io</a></strong><br>Web · iOS · Android · <a href="https://www.linkedin.com/in/petroffn/">LinkedIn</a></p>
 
 I’ve worked in tech since 2008. I build AI-powered testing workflows for web and mobile, drawing on exploratory testing and test automation. Based in Batumi, Georgia.
 
