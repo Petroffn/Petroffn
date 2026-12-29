@@ -23,7 +23,7 @@ I’ve worked in tech since 2008. I build AI-powered testing workflows for web a
 
 **AI & agents**
 
-![Codex](https://img.shields.io/badge/Codex-7346A8?style=for-the-badge) ![Claude Code](https://img.shields.io/badge/Claude%20Code-7346A8?style=for-the-badge) ![MCP](https://img.shields.io/badge/MCP-7346A8?style=for-the-badge) ![Agent Skills](https://img.shields.io/badge/Agent%20Skills-7346A8?style=for-the-badge)
+![Codex](https://img.shields.io/badge/Codex-7346A8?style=for-the-badge) ![Claude Code](https://img.shields.io/badge/Claude%20Code-7346A8?style=for-the-badge) ![MCP](https://img.shields.io/badge/MCP-7346A8?style=for-the-badge) ![Agent Skills](https://img.shields.io/badge/Agent%20Skills-7346A8?style=for-the-badge) ![Playwright MCP](https://img.shields.io/badge/Playwright%20MCP-7346A8?style=for-the-badge) ![Appium MCP](https://img.shields.io/badge/Appium%20MCP-7346A8?style=for-the-badge)
 
 **CI & infrastructure**
 
